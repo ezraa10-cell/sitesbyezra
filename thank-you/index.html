@@ -6,47 +6,184 @@
 <meta name="robots" content="noindex">
 <meta name="description" content="Your payment went through. Ezra will be in touch about getting your website live.">
 <title>Thank you | Sites by Ezra</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#f4f1ea;--ink:#1c211c;--muted:#5c665e;--line:#ddd6c8;--accent:#1f6b45}
+:root{
+  --green:#1f6b45;
+  --green-deep:#145c38;
+  --teal:#0f766e;
+  --amber:#e08a12;
+  --cream:#f4f1ea;
+  --ink:#1c211c;
+  --muted:#5c665e;
+}
 *{box-sizing:border-box}
-body{margin:0;min-height:100vh;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.5}
-a{color:inherit;text-decoration:none}
-a:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
-main{max-width:40rem;margin:0 auto;padding:4.5rem 1.5rem 3rem}
-.brand{display:inline-block;margin:0 0 1.75rem;font-size:.8rem;font-weight:650;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
-h1{margin:0 0 1.25rem;font-size:clamp(2.1rem,7vw,3.25rem);line-height:1.12;letter-spacing:-.03em;font-weight:650}
-.lead,.note,.contact p{margin:0;font-size:1.125rem;max-width:38rem}
-.lead{color:var(--ink)}
-.steps{list-style:none;margin:2.25rem 0 0;padding:0;border-top:1px solid var(--line)}
-.steps li{display:grid;grid-template-columns:3.25rem 1fr;gap:.75rem;align-items:baseline;padding:1.15rem 0;border-bottom:1px solid var(--line)}
-.num{font-size:.8rem;font-weight:650;letter-spacing:.04em;color:var(--accent)}
-.steps p{margin:0;font-size:1.05rem}
-.note{margin-top:1.75rem;color:var(--muted)}
-.note strong{color:var(--ink);font-weight:650}
-.contact{margin-top:2.25rem;padding-top:1.75rem;border-top:1px solid var(--line)}
-.contact p{margin-bottom:1.5rem;color:var(--muted)}
-.contact a[href^="mailto:"]{color:var(--accent);font-weight:650;text-decoration:underline;text-underline-offset:3px}
-.home{display:inline-flex;align-items:center;justify-content:center;background:var(--accent);color:#fff;font-weight:650;font-size:1rem;padding:.9rem 1.15rem}
-.home:hover{background:#18573a}
-footer{max-width:40rem;margin:0 auto;padding:0 1.5rem 3rem;color:var(--muted);font-size:.85rem}
+body{
+  margin:0;
+  min-height:100vh;
+  color:var(--ink);
+  font-family:Poppins,system-ui,-apple-system,"Segoe UI",sans-serif;
+  line-height:1.55;
+  background:
+    radial-gradient(900px 480px at 8% -10%, rgba(251,191,36,.55), transparent 55%),
+    radial-gradient(800px 520px at 100% 0%, rgba(45,212,191,.45), transparent 50%),
+    linear-gradient(165deg, #1f6b45 0%, #0f766e 52%, #115e59 100%);
+}
+a{color:inherit}
+a:focus-visible{outline:3px solid #fff;outline-offset:4px}
+.wrap{max-width:40rem;margin:0 auto;padding:2.5rem 1.25rem 2rem}
+.card{
+  background:#fff;
+  border-radius:28px;
+  padding:2.75rem 2.25rem 2.25rem;
+  box-shadow:0 24px 60px rgba(12,40,32,.28);
+  text-align:center;
+}
+.brand{
+  display:inline-block;
+  margin:0 0 1.5rem;
+  font-size:.78rem;
+  font-weight:600;
+  letter-spacing:.12em;
+  text-transform:uppercase;
+  color:var(--green);
+  text-decoration:none;
+}
+.check{
+  width:92px;
+  height:92px;
+  margin:0 auto 1.35rem;
+  border-radius:50%;
+  display:grid;
+  place-items:center;
+  background:linear-gradient(145deg,#2f9d62,#1f6b45 55%,#0f766e);
+  box-shadow:0 12px 28px rgba(31,107,69,.35);
+}
+.check svg{display:block}
+h1{
+  margin:0 0 .85rem;
+  font-size:clamp(2rem,6vw,2.85rem);
+  line-height:1.12;
+  letter-spacing:-.03em;
+  font-weight:700;
+}
+.lead{
+  margin:0 auto;
+  max-width:34rem;
+  color:var(--muted);
+  font-size:1.05rem;
+}
+.steps{margin-top:2.25rem;text-align:left}
+.steps h2{
+  margin:0 0 1rem;
+  text-align:center;
+  font-size:1.15rem;
+  font-weight:700;
+  letter-spacing:-.02em;
+}
+ol{list-style:none;margin:0;padding:0;display:grid;gap:.85rem}
+li{
+  display:grid;
+  grid-template-columns:3.25rem 1fr;
+  gap:.9rem;
+  align-items:center;
+  background:var(--cream);
+  border-radius:18px;
+  padding:.95rem 1rem;
+}
+.icon{
+  width:3.25rem;
+  height:3.25rem;
+  border-radius:16px;
+  display:grid;
+  place-items:center;
+  color:#fff;
+}
+.icon svg{display:block}
+.icon-a{background:linear-gradient(160deg,#34a56a,#1f6b45)}
+.icon-b{background:linear-gradient(160deg,#2dd4bf,#0f766e)}
+.icon-c{background:linear-gradient(160deg,#fbbf24,#e08a12)}
+li p{margin:0;font-size:1rem;font-weight:500}
+.note{
+  margin:1.35rem 0 0;
+  padding:1rem 1.1rem;
+  border-radius:16px;
+  background:#eef8f2;
+  color:#24543a;
+  font-size:.98rem;
+}
+.note strong{color:var(--green-deep)}
+.contact{margin-top:1.5rem}
+.contact p{margin:0 0 1.1rem;color:var(--muted);font-size:1rem}
+.contact a[href^="mailto:"]{color:var(--green);font-weight:600}
+.home{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  min-height:3.15rem;
+  padding:.85rem 1.4rem;
+  border-radius:999px;
+  background:linear-gradient(90deg,#1f6b45,#0f766e);
+  color:#fff;
+  text-decoration:none;
+  font-weight:600;
+  box-shadow:0 10px 24px rgba(15,118,110,.28);
+}
+.home:hover{filter:brightness(1.08)}
+footer{
+  margin:1.25rem 0 0;
+  text-align:center;
+  color:rgba(244,241,234,.88);
+  font-size:.85rem;
+}
 @media(max-width:700px){
-main{padding:3rem 1.25rem 2rem}
-.lead,.note,.contact p,.steps p{font-size:1.05rem}
-.steps li{grid-template-columns:2.5rem 1fr}
-.home{width:100%}
+  .wrap{padding:1rem .85rem 1.25rem}
+  .card{border-radius:22px;padding:2rem 1.15rem 1.4rem}
+  .check{width:80px;height:80px}
+  .lead,.contact p{font-size:.98rem}
+  li{grid-template-columns:2.85rem 1fr;padding:.85rem .8rem;gap:.7rem}
+  .icon{width:2.85rem;height:2.85rem;border-radius:14px}
+  li p{font-size:.95rem}
+  .home{width:100%}
 }
 </style>
 </head>
 <body>
-<main>
+<div class="wrap">
+<main class="card">
 <a class="brand" href="https://sitesbyezra.com/">Sites by Ezra</a>
+<div class="check" aria-hidden="true">
+<svg width="46" height="46" viewBox="0 0 46 46" fill="none">
+<path d="M12 24.5l7.2 7.2L34 16" stroke="#fff" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+</div>
 <h1>You’re all set — thank you!</h1>
 <p class="lead">Your payment went through. Check your email for your receipt and the next steps for getting your website live.</p>
-<ol class="steps">
-<li><span class="num">01</span><p>Ezra will reach out within 1 business day.</p></li>
-<li><span class="num">02</span><p>Reply to that email with your logo, photos, hours, and any changes you want.</p></li>
-<li><span class="num">03</span><p>Your site goes live once you approve it.</p></li>
+<section class="steps" aria-labelledby="next">
+<h2 id="next">What happens next</h2>
+<ol>
+<li>
+<span class="icon icon-a" aria-hidden="true">
+<svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M5 7.5h14v8.2H8.2L5 18.2V7.5z" stroke="#fff" stroke-width="1.8" stroke-linejoin="round"/><path d="M8 11h8M8 13.4h5" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/></svg>
+</span>
+<p>Ezra will reach out within 1 business day.</p>
+</li>
+<li>
+<span class="icon icon-b" aria-hidden="true">
+<svg width="26" height="26" viewBox="0 0 24 24" fill="none"><rect x="4" y="5.5" width="16" height="13" rx="2" stroke="#fff" stroke-width="1.8"/><circle cx="9" cy="10" r="1.4" fill="#fff"/><path d="M4.8 16.2l4.2-3.4 2.6 2.1 2.3-1.8 5.3 4.2" stroke="#fff" stroke-width="1.8" stroke-linejoin="round"/></svg>
+</span>
+<p>Reply to that email with your logo, photos, hours, and any changes you want.</p>
+</li>
+<li>
+<span class="icon icon-c" aria-hidden="true">
+<svg width="26" height="26" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="7.2" stroke="#fff" stroke-width="1.8"/><path d="M12 4.8c2.2 2.1 3.3 4.5 3.3 7.2S14.2 17.1 12 19.2C9.8 17.1 8.7 14.7 8.7 12S9.8 6.9 12 4.8zM5 12h14" stroke="#fff" stroke-width="1.8" stroke-linejoin="round"/></svg>
+</span>
+<p>Your site goes live once you approve it.</p>
+</li>
 </ol>
+</section>
 <p class="note">The <strong>$50/month</strong> covers hosting and updates. You can cancel anytime.</p>
 <div class="contact">
 <p>Questions? Email <a href="mailto:ezraa10@gmail.com">ezraa10@gmail.com</a>.</p>
@@ -54,6 +191,7 @@ main{padding:3rem 1.25rem 2rem}
 </div>
 </main>
 <footer>© <span id="year">2026</span> Sites by Ezra</footer>
+</div>
 <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
 </body>
 </html>

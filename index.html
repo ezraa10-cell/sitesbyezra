@@ -3,34 +3,422 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Sites by Ezra — one-page websites for local businesses. $500 setup + $50/month hosting and updates.">
-<title>Sites by Ezra</title>
+<meta name="description" content="Sites by Ezra builds one-page websites for local businesses. $500 setup, then $50 a month for hosting and small updates. Cancel anytime.">
+<meta name="theme-color" content="#6D28D9">
+<title>Sites by Ezra — one-page websites for local businesses</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js')</script>
 <style>
-:root{--bg:#f4f1ea;--ink:#1c211c;--muted:#5c665e;--line:#ddd6c8;--accent:#1f6b45}
+:root{
+  --navy:#0F172A;
+  --muted:#475569;
+  --line:#E2E8F0;
+  --bg:#F8FAFC;
+  --violet:#6D28D9;
+  --pink:#EC4899;
+  --orange:#F97316;
+  --card:rgba(255,255,255,.78);
+}
 *{box-sizing:border-box}
-body{margin:0;min-height:100vh;background:var(--bg);color:var(--ink);font-family:Poppins,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.5}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  color:var(--navy);
+  background:var(--bg);
+  font-family:"Plus Jakarta Sans",Poppins,system-ui,sans-serif;
+  line-height:1.6;
+  overflow-x:hidden;
+}
+img,svg{display:block;max-width:100%}
 a{color:inherit}
-a:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
-main{max-width:40rem;margin:0 auto;padding:4.5rem 1.5rem 3rem}
-.brand{margin:0 0 1.75rem;font-size:.8rem;font-weight:650;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);text-decoration:none}
-h1{margin:0 0 1.25rem;font-size:clamp(2.1rem,7vw,3.25rem);line-height:1.12;letter-spacing:-.03em;font-weight:650}
-p{margin:0 0 1rem;font-size:1.2rem}
-.contact a{color:var(--accent);font-weight:650}
-footer{max-width:40rem;margin:0 auto;padding:0 1.5rem 3rem;color:var(--muted);font-size:.85rem}
-@media(max-width:700px){main{padding:3rem 1.25rem 2rem}p{font-size:1.1rem}}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--violet);outline-offset:3px}
+.skip{position:absolute;left:1rem;top:-4rem;background:#fff;color:var(--navy);padding:.6rem 1rem;border-radius:8px;z-index:20}
+.skip:focus{top:1rem}
+.bg{position:fixed;inset:0;z-index:-1;overflow:hidden;background:
+  radial-gradient(900px 500px at 8% -10%, rgba(109,40,217,.18), transparent 60%),
+  radial-gradient(800px 480px at 100% 0%, rgba(236,72,153,.16), transparent 55%),
+  radial-gradient(700px 500px at 80% 100%, rgba(249,115,22,.14), transparent 50%),
+  var(--bg)}
+.blob{position:absolute;border-radius:50%;filter:blur(60px);opacity:.45}
+.blob-a{width:380px;height:380px;left:-160px;top:-80px;background:#6D28D9;animation:drift 16s ease-in-out infinite}
+.blob-b{width:320px;height:320px;right:-140px;top:20px;background:#EC4899;animation:drift 18s ease-in-out infinite reverse}
+.blob-c{width:280px;height:280px;left:42%;top:640px;background:#F97316;opacity:.35;animation:drift 20s ease-in-out infinite}
+@keyframes drift{50%{transform:translate(28px,-22px) scale(1.08)}}
+.wrap{width:min(1120px,calc(100% - 2rem));margin:0 auto}
+.logo{display:inline-flex;align-items:center;gap:.7rem;text-decoration:none;color:var(--navy);font-weight:800;letter-spacing:-.03em;font-size:1.05rem}
+.logo svg{width:40px;height:40px;flex:none}
+.grad{background:linear-gradient(120deg,#6D28D9,#EC4899 52%,#F97316);-webkit-background-clip:text;background-clip:text;color:transparent}
+header{
+  position:sticky;top:0;z-index:10;
+  background:rgba(248,250,252,.78);
+  backdrop-filter:blur(16px);
+  border-bottom:1px solid rgba(226,232,240,.8);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:76px}
+.nav-links{display:flex;align-items:center;gap:1.35rem;font-weight:600;font-size:.95rem;color:var(--muted)}
+.nav-links a{text-decoration:none}
+.nav-links a:hover{color:var(--navy)}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  min-height:48px;padding:.75rem 1.15rem;border-radius:999px;
+  font-weight:700;text-decoration:none;border:0;cursor:pointer;
+}
+.btn-primary{background:var(--violet);color:#fff;box-shadow:0 10px 24px rgba(109,40,217,.28)}
+.btn-primary:hover{background:#5B21B6}
+.btn-ghost{background:rgba(255,255,255,.7);color:var(--navy);border:1px solid var(--line)}
+.btn-ghost:hover{border-color:#CBD5E1;background:#fff}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:3rem;align-items:center;padding:4.5rem 0 3.5rem}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  padding:.35rem .7rem;border-radius:999px;
+  background:rgba(255,255,255,.75);border:1px solid rgba(109,40,217,.18);
+  color:var(--violet);font-weight:700;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;
+}
+h1{margin:.9rem 0 .8rem;font-size:clamp(2.5rem,5.4vw,4.4rem);line-height:1.02;letter-spacing:-.045em;font-weight:800}
+.mark{background:linear-gradient(transparent 62%, rgba(236,72,153,.35) 62%, rgba(249,115,22,.4) 100%)}
+.lede{margin:0 0 1.5rem;max-width:38rem;color:var(--muted);font-size:1.12rem}
+.actions{display:flex;flex-wrap:wrap;gap:.75rem}
+.mock{margin:0}
+.browser{
+  background:rgba(255,255,255,.82);
+  border:1px solid rgba(255,255,255,.9);
+  border-radius:22px;
+  box-shadow:0 30px 70px rgba(15,23,42,.14);
+  overflow:hidden;
+  backdrop-filter:blur(12px);
+}
+.chrome{display:flex;align-items:center;gap:.4rem;padding:.7rem .85rem;background:rgba(248,250,252,.9);border-bottom:1px solid var(--line)}
+.chrome i{width:9px;height:9px;border-radius:50%;display:block}
+.chrome i:nth-child(1){background:#F97316}
+.chrome i:nth-child(2){background:#EC4899}
+.chrome i:nth-child(3){background:#6D28D9}
+.url{margin-left:.45rem;flex:1;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.28rem .7rem;font-size:.75rem;color:var(--muted);display:flex;justify-content:space-between;gap:.5rem}
+.tag{font-weight:800;color:var(--violet);letter-spacing:.06em;text-transform:uppercase;font-size:.68rem}
+.mini{padding:1rem}
+.mini-top{display:flex;justify-content:space-between;align-items:center;font-size:.78rem;font-weight:700}
+.pill{background:linear-gradient(120deg,#6D28D9,#EC4899,#F97316);color:#fff;border-radius:999px;padding:.2rem .5rem;font-size:.65rem;letter-spacing:.06em;text-transform:uppercase}
+.mini-hero{margin-top:.8rem;border-radius:16px;padding:1.1rem;color:#fff;background:linear-gradient(145deg,#6D28D9,#EC4899 60%,#F97316)}
+.mini-hero p{margin:0;font-size:.75rem;opacity:.9}
+.mini-hero strong{display:block;margin:.25rem 0 .7rem;font-size:1.25rem;letter-spacing:-.03em;line-height:1.2}
+.mini-btns{display:flex;gap:.4rem}
+.mini-btns span{background:rgba(255,255,255,.2);border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:.28rem .6rem;font-size:.72rem;font-weight:700}
+.mini-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:.45rem;margin-top:.55rem}
+.mini-grid div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.55rem;font-size:.72rem;color:var(--muted)}
+.mini-grid b{display:block;color:var(--navy);font-size:.78rem}
+.caption{margin:.7rem 0 0;color:var(--muted);font-size:.85rem;text-align:center}
+section{padding:4.5rem 0}
+.section-head{max-width:40rem;margin-bottom:1.75rem}
+.kicker{margin:0 0 .4rem;color:var(--violet);font-weight:800;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase}
+h2{margin:0;font-size:clamp(1.8rem,3vw,2.6rem);letter-spacing:-.04em;line-height:1.15}
+.cards{display:grid;grid-template-columns:repeat(6,1fr);gap:1rem}
+.card{
+  grid-column:span 2;
+  background:var(--card);
+  border:1px solid rgba(255,255,255,.9);
+  border-radius:22px;
+  padding:1.25rem 1.2rem 1.3rem;
+  box-shadow:0 16px 40px rgba(15,23,42,.06);
+  backdrop-filter:blur(14px);
+}
+.card:nth-child(4),.card:nth-child(5){grid-column:span 3}
+.card,.step{transition:transform .2s ease,box-shadow .2s ease}
+.card:hover{transform:translateY(-4px);box-shadow:0 22px 48px rgba(15,23,42,.1)}
+.icon{
+  width:44px;height:44px;border-radius:14px;display:grid;place-items:center;margin-bottom:.8rem;color:#fff;
+  background:linear-gradient(145deg,#6D28D9,#EC4899);
+}
+.card:nth-child(2) .icon{background:linear-gradient(145deg,#7C3AED,#F97316)}
+.card:nth-child(3) .icon{background:linear-gradient(145deg,#EC4899,#F97316)}
+.card:nth-child(4) .icon{background:linear-gradient(145deg,#6D28D9,#7C3AED)}
+.card:nth-child(5) .icon{background:linear-gradient(145deg,#DB2777,#F97316)}
+.card h3{margin:0 0 .35rem;font-size:1.08rem;letter-spacing:-.02em}
+.card p{margin:0;color:var(--muted);font-size:.95rem}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+.step{
+  background:var(--card);border:1px solid rgba(255,255,255,.9);border-radius:22px;padding:1.3rem;
+  box-shadow:0 16px 40px rgba(15,23,42,.06);backdrop-filter:blur(14px);
+}
+.step:hover{transform:translateY(-4px)}
+.num{
+  width:42px;height:42px;border-radius:14px;display:grid;place-items:center;
+  color:#fff;font-weight:800;margin-bottom:.8rem;
+  background:linear-gradient(145deg,#6D28D9,#EC4899 70%,#F97316);
+}
+.step h3{margin:0 0 .35rem;letter-spacing:-.02em}
+.step p{margin:0;color:var(--muted)}
+.price-wrap{display:flex;justify-content:center}
+.price{
+  width:min(520px,100%);
+  background:rgba(255,255,255,.86);
+  border:1px solid rgba(255,255,255,.95);
+  border-radius:28px;
+  padding:1.6rem 1.5rem 1.5rem;
+  box-shadow:0 24px 60px rgba(109,40,217,.12);
+  backdrop-filter:blur(16px);
+  position:relative;
+  overflow:hidden;
+}
+.price:before{
+  content:"";position:absolute;inset:0 0 auto 0;height:6px;
+  background:linear-gradient(90deg,#6D28D9,#EC4899,#F97316);
+}
+.price h2{font-size:2rem}
+.amount{display:flex;align-items:flex-end;gap:.35rem;margin:.4rem 0 .2rem}
+.amount b{font-size:clamp(3rem,6vw,3.8rem);letter-spacing:-.05em;line-height:1}
+.amount span{color:var(--muted);font-weight:600;padding-bottom:.4rem}
+.plus{margin:.2rem 0 1rem;font-size:1.15rem}
+.plus b{font-size:1.45rem}
+.checks{margin:0 0 1.25rem;padding:0;list-style:none;color:var(--muted)}
+.checks li{padding:.35rem 0 .35rem 1.6rem;position:relative}
+.checks li:before{content:"";position:absolute;left:0;top:.65rem;width:.7rem;height:.4rem;border-left:2px solid var(--violet);border-bottom:2px solid var(--violet);transform:rotate(-45deg)}
+.price .btn{width:100%}
+.faq{display:grid;gap:.7rem}
+details{
+  background:var(--card);border:1px solid rgba(255,255,255,.9);border-radius:16px;
+  padding:.2rem 1rem;box-shadow:0 10px 30px rgba(15,23,42,.04);
+}
+summary{cursor:pointer;font-weight:700;padding:.85rem 0;list-style:none;display:flex;justify-content:space-between;gap:1rem}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";color:var(--violet);font-size:1.3rem;line-height:1}
+details[open] summary:after{content:"–"}
+details p{margin:0 0 1rem;color:var(--muted)}
+.final{
+  text-align:center;
+  background:linear-gradient(145deg,#4C1D95,#6D28D9 45%,#DB2777);
+  color:#fff;border-radius:28px;padding:3rem 1.4rem;
+  box-shadow:0 24px 60px rgba(76,29,149,.28);
+}
+.final h2{color:#fff}
+.final p{margin:.6rem auto 1.3rem;max-width:36rem;color:rgba(255,255,255,.9)}
+.final .btn{background:#fff;color:var(--violet)}
+.final .btn:hover{background:#F8FAFC}
+footer{padding:2.5rem 0 3rem;color:var(--muted);font-size:.95rem}
+.foot{display:flex;justify-content:space-between;gap:1.5rem;flex-wrap:wrap;align-items:flex-start}
+.foot a{color:var(--violet);font-weight:700}
+.fine{margin:.35rem 0 0}
+@media(prefers-reduced-motion:no-preference){
+  [data-reveal]{animation:rise .7s ease both}
+}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .blob,[data-reveal]{animation:none;opacity:1;transform:none}
+  .card:hover,.step:hover{transform:none}
+}
+@media(max-width:900px){
+  .nav-links a:not(.btn){display:none}
+  .hero{grid-template-columns:1fr;gap:2rem;padding-top:2.5rem}
+  .cards{grid-template-columns:1fr}
+  .card,.card:nth-child(4),.card:nth-child(5){grid-column:auto}
+  .steps{grid-template-columns:1fr}
+  section{padding:3.2rem 0}
+}
+@media(max-width:640px){
+  .wrap{width:min(1120px,calc(100% - 1.4rem))}
+  h1{font-size:2.35rem}
+  .actions .btn,.price .btn,.final .btn{width:100%}
+  .logo span{font-size:.98rem}
+}
 </style>
 </head>
 <body>
-<main>
-<a class="brand" href="https://sitesbyezra.com/">Sites by Ezra</a>
-<h1>One-page websites for local businesses.</h1>
-<p>$500 setup + $50/month hosting and updates.</p>
-<p class="contact">Contact <a href="mailto:ezraa10@gmail.com">ezraa10@gmail.com</a>.</p>
+<a class="skip" href="#main">Skip to content</a>
+<div class="bg" aria-hidden="true"><div class="blob blob-a"></div><div class="blob blob-b"></div><div class="blob blob-c"></div></div>
+<svg width="0" height="0" aria-hidden="true" style="position:absolute">
+  <defs>
+    <linearGradient id="brand" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6D28D9"/>
+      <stop offset=".55" stop-color="#EC4899"/>
+      <stop offset="1" stop-color="#F97316"/>
+    </linearGradient>
+  </defs>
+</svg>
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="https://sitesbyezra.com/" aria-label="Sites by Ezra home">
+      <svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="12" fill="url(#brand)"/><rect x="8" y="11" width="24" height="17" rx="3" fill="none" stroke="#fff" stroke-width="1.7"/><circle cx="12.2" cy="15.2" r="1.05" fill="#fff"/><circle cx="15.5" cy="15.2" r="1.05" fill="#fff"/><circle cx="18.8" cy="15.2" r="1.05" fill="#fff"/></svg>
+      <span>Sites by <span class="grad">Ezra</span></span>
+    </a>
+    <nav class="nav-links" aria-label="Page">
+      <a href="#included">What’s included</a>
+      <a href="#how">How it works</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq">FAQ</a>
+      <a class="btn btn-primary" href="mailto:ezraa10@gmail.com?subject=Website%20for%20my%20business">Email Ezra</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+  <div class="wrap hero">
+    <div data-reveal>
+      <p class="eyebrow">One-page websites for local businesses</p>
+      <h1>Websites that make local businesses <span class="mark">look legit.</span></h1>
+      <p class="lede">A single page for your shop, service, or studio. $500 to set it up. $50 a month for hosting and small updates. Cancel anytime.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="mailto:ezraa10@gmail.com?subject=Website%20for%20my%20business">Email Ezra</a>
+        <a class="btn btn-ghost" href="#pricing">See pricing</a>
+      </div>
+    </div>
+    <figure class="mock" data-reveal>
+      <div class="browser">
+        <div class="chrome" aria-hidden="true"><i></i><i></i><i></i><div class="url"><span>example-layout</span><span class="tag">Example</span></div></div>
+        <div class="mini">
+          <div class="mini-top"><span>Your Business</span><span class="pill">Example</span></div>
+          <div class="mini-hero">
+            <p>A neighborhood shop</p>
+            <strong>Open today. Easy to find.</strong>
+            <div class="mini-btns"><span>Call</span><span>Directions</span></div>
+          </div>
+          <div class="mini-grid">
+            <div><b>Hours</b>On the page</div>
+            <div><b>Map</b>Where you are</div>
+            <div><b>Form</b>Write to you</div>
+          </div>
+        </div>
+      </div>
+      <figcaption class="caption">Example layout. Not a real client.</figcaption>
+    </figure>
+  </div>
+
+  <section id="included">
+    <div class="wrap">
+      <div class="section-head" data-reveal>
+        <p class="kicker">What’s included</p>
+        <h2>Everything a local business needs on one page.</h2>
+      </div>
+      <div class="cards">
+        <article class="card" data-reveal>
+          <div class="icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><rect x="7" y="3" width="10" height="18" rx="2" stroke="#fff" stroke-width="1.8"/><path d="M10 18h4" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/></svg></div>
+          <h3>Mobile-friendly one-page site</h3>
+          <p>One page that reads clearly on a phone, with your name, offer, hours, and how to reach you.</p>
+        </article>
+        <article class="card" data-reveal>
+          <div class="icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="6" stroke="#fff" stroke-width="1.8"/><path d="M16 16l4 4" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/></svg></div>
+          <h3>Google-ready</h3>
+          <p>A title, description, and page structure search engines can read. No ranking promises.</p>
+        </article>
+        <article class="card" data-reveal>
+          <div class="icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M8.2 4.8h2.2l1 3.2-1.7.8a9.5 9.5 0 0 0 4.5 4.5l.8-1.7 3.2 1v2.2a1.6 1.6 0 0 1-1.7 1.6A13.2 13.2 0 0 1 6.6 6.5a1.6 1.6 0 0 1 1.6-1.7z" stroke="#fff" stroke-width="1.7" stroke-linejoin="round"/></svg></div>
+          <h3>Click-to-call</h3>
+          <p>A button that starts a phone call to your business from a mobile phone.</p>
+        </article>
+        <article class="card" data-reveal>
+          <div class="icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 21s6-5.2 6-10a6 6 0 1 0-12 0c0 4.8 6 10 6 10z" stroke="#fff" stroke-width="1.8"/><circle cx="12" cy="11" r="2" stroke="#fff" stroke-width="1.8"/></svg></div>
+          <h3>Contact form and map</h3>
+          <p>A short form so people can write you, and a map that shows where you are.</p>
+        </article>
+        <article class="card" data-reveal>
+          <div class="icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M13 3L6 13h5l-1 8 8-12h-5l0-6z" stroke="#fff" stroke-width="1.8" stroke-linejoin="round"/></svg></div>
+          <h3>Fast hosting</h3>
+          <p>The page is hosted for you. The $50 a month covers hosting and small updates.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="how">
+    <div class="wrap">
+      <div class="section-head" data-reveal>
+        <p class="kicker">How it works</p>
+        <h2>Three steps. You approve it before it goes live.</h2>
+      </div>
+      <div class="steps">
+        <article class="step" data-reveal>
+          <div class="num">1</div>
+          <h3>I build a free preview</h3>
+          <p>Email me about your business. I’ll put together a one-page preview for you to look at.</p>
+        </article>
+        <article class="step" data-reveal>
+          <div class="num">2</div>
+          <h3>You approve</h3>
+          <p>Tell me what to change. The site does not go live until you approve it.</p>
+        </article>
+        <article class="step" data-reveal>
+          <div class="num">3</div>
+          <h3>It goes live</h3>
+          <p>After you approve it, the site goes live. Hosting and small updates are $50 a month, and you can cancel anytime.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="pricing">
+    <div class="wrap">
+      <div class="price-wrap">
+        <article class="price" data-reveal>
+          <p class="kicker">Pricing</p>
+          <h2>Simple pricing.</h2>
+          <div class="amount"><b>$500</b><span>setup</span></div>
+          <p class="plus"><b>$50</b>/month for hosting and small updates.</p>
+          <ul class="checks">
+            <li>Mobile-friendly one-page site</li>
+            <li>Google-ready page</li>
+            <li>Click-to-call, contact form, and map</li>
+            <li>Fast hosting</li>
+            <li>Cancel the monthly plan anytime</li>
+          </ul>
+          <a class="btn btn-primary" href="mailto:ezraa10@gmail.com?subject=Website%20for%20my%20business">Email Ezra</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head" data-reveal>
+        <p class="kicker">FAQ</p>
+        <h2>A few straight answers.</h2>
+      </div>
+      <div class="faq" data-reveal>
+        <details>
+          <summary>What do I get?</summary>
+          <p>A mobile-friendly one-page website with a title and description search engines can read, a click-to-call button, a contact form, a map, and hosting.</p>
+        </details>
+        <details>
+          <summary>What does it cost?</summary>
+          <p>$500 to set the site up. Then $50 a month for hosting and small updates. You can cancel anytime.</p>
+        </details>
+        <details>
+          <summary>How does a project start?</summary>
+          <p>Email Ezra. He builds a free preview. You approve it, and then the site goes live.</p>
+        </details>
+        <details>
+          <summary>Can I cancel the monthly plan?</summary>
+          <p>Yes. The $50 a month can be cancelled anytime.</p>
+        </details>
+        <details>
+          <summary>How do I reach you?</summary>
+          <p>Email <a href="mailto:ezraa10@gmail.com?subject=Website%20for%20my%20business">ezraa10@gmail.com</a>.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap" style="padding-bottom:1rem">
+    <section class="final" data-reveal>
+      <h2>Want a site that looks like you mean it?</h2>
+      <p>Email Ezra about your business. You’ll get a free preview, and the site goes live once you approve it.</p>
+      <a class="btn" href="mailto:ezraa10@gmail.com?subject=Website%20for%20my%20business">Email Ezra</a>
+    </section>
+  </div>
 </main>
-<footer>© <span id="year">2026</span> Sites by Ezra</footer>
-<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+<footer>
+  <div class="wrap foot">
+    <div>
+      <a class="logo" href="https://sitesbyezra.com/">
+        <svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="12" fill="url(#brand)"/><rect x="8" y="11" width="24" height="17" rx="3" fill="none" stroke="#fff" stroke-width="1.7"/><circle cx="12.2" cy="15.2" r="1.05" fill="#fff"/><circle cx="15.5" cy="15.2" r="1.05" fill="#fff"/><circle cx="18.8" cy="15.2" r="1.05" fill="#fff"/></svg>
+        <span>Sites by <span class="grad">Ezra</span></span>
+      </a>
+      <p class="fine">EZRA ANDERSON-WYCHE LLC<br>PO Box 15754<br>Phoenix, AZ 85060</p>
+    </div>
+    <p class="fine"><a href="mailto:ezraa10@gmail.com?subject=Website%20for%20my%20business">ezraa10@gmail.com</a><br>© <span id="year">2026</span> Sites by Ezra</p>
+  </div>
+</footer>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+</script>
 </body>
 </html>

@@ -1,0 +1,13 @@
+/* Sites by Ezra design tokens. Source of truth is the :root block in styles.<hash>.css (built from build.py). */
+:root{
+  --bg:#FAFAF7;--surface:#FFFFFF;--surface-2:#F3F1EC;--text:#0F172A;--muted:#475569;--faint:#64748B;
+  --border:#E4E1DA;--border-strong:#64748B;--accent:#6D28D9;--accent-hover:#5B21B6;--accent-active:#4C1D95;
+  --accent-tint:#F3EEFD;--accent-contrast:#FFFFFF;--dark:#1E1B4B;--on-dark:#FFFFFF;--on-dark-muted:#CBD5E1;--on-dark-accent:#C4B5FD;
+  --success:#047857;--error:#B91C1C;
+  --shadow-1:0 1px 2px rgba(15,23,42,.06);--shadow-2:0 8px 24px rgba(15,23,42,.10);
+  --radius:12px;--radius-device:36px;
+  --s1:4px;--s2:8px;--s3:12px;--s4:16px;--s5:24px;--s6:32px;--s7:48px;--s8:64px;--s9:96px;--s10:128px;
+  --font-display:'Instrument Serif','Serif Fallback',Georgia,'Times New Roman',serif;
+  --font-text:'Plus Jakarta Sans','Jakarta Fallback',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --ease:cubic-bezier(.2,.8,.2,1);
+}

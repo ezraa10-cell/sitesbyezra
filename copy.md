@@ -1,0 +1,420 @@
+# copy.md — every user-visible string on sitesbyezra.com
+
+Active variant: **A** for all commitments (T1–T7). Variant B strings are listed in the table below and go live only after Ezra confirms in writing.
+
+
+| ID | Variant A (live) | Variant B (after Ezra confirms) |
+|---|---|---|
+| T1 Timeline | "I reach out within 1 business day of your order, and your site doesn't go live until you approve it." | "First draft within {3} business days of your questionnaire." (also: trust-strip item 2 → "First draft in 3 business days"; step 3; FAQ 4; thank-you step 2) |
+| T2 Guarantee | "You approve it before it goes live. Tell me what to change." | "Love it or full refund within {14} days of your order." (guarantee band H2 "Love it, or you get your money back."; FAQ 5; refunds page; pricing guarantee line) |
+| T3 Monthly updates | "small updates: your hours, prices, photos and text" | "up to {2} update requests a month" |
+| T4 Ownership | "Your text, photos and logo are yours." | + "If you cancel, I send you your site files on request." |
+| T5 Domain | "Domain names are handled separately — ask me." | + who pays registration; FAQ 1 domain sentence |
+| T6 Draft rounds | not stated | "up to {2} rounds of changes on the first draft" |
+| T7 Contact form | "A contact form" kept in What you get (published before the redesign) — Ezra to confirm he still delivers it | — |
+
+Lines held back until Ezra confirms: free-preview offer ("Want a look first? Email me about a free preview"), "Already got a preview from me? Use the same button — I'll match your order to it.", "Ordered twice by mistake? Email me and I'll refund the duplicate." (live wording: "Email me right away."), founder "why I do this" sentence, founder photo, governing-law clause in Terms.
+
+
+## /
+- Sites by Ezra | One-Page Websites for Local Businesses
+- Skip to content
+- Sites by Ezra
+- Examples
+- How it works
+- Pricing
+- FAQ
+- Get my site
+- Examples
+- How it works
+- Pricing
+- FAQ
+- One-page websites for local businesses
+- A one-page website that makes it easy to
+- book you
+- .
+- Done for you, for barbershops, salons, nail spas and other local shops. $500 to set up, then $50 a month for hosting and updates. Cancel anytime.
+- Get my site
+- $550 due today ($500 setup + first month). Secure checkout by Stripe.
+- See sample designs ↓
+- Questions first? Email me
+- Secure checkout (Stripe)
+- You approve it before it goes live
+- Cancel anytime
+- You deal with Ezra directly
+- Sample designs. Fictional businesses.
+- Sample designs
+- See what your page could look like.
+- These are fictional businesses I designed to show the style. Open any of them on your phone — they're real, working pages.
+- Barbershop
+- Sample design
+- Harborline Barbers (sample)
+- Dark, confident, built around a big Book now button.
+- Book now button
+- Click-to-call
+- Hours & directions
+- Open sample site
+- (opens in a new tab)
+- Salon
+- Sample design
+- Studio Lumen (sample)
+- Light and calm, with services and prices up front.
+- Book now button
+- Click-to-call
+- Hours & directions
+- Open sample site
+- (opens in a new tab)
+- Nail spa
+- Sample design
+- Petal & Polish (sample)
+- Soft and photo-forward, easy to book in two taps.
+- Book now button
+- Click-to-call
+- Hours & directions
+- Open sample site
+- (opens in a new tab)
+- Samples use made-up names and details. Your page will use your real name, hours, services and photos.
+- How it works
+- From order to live site in four steps.
+- 1
+- 1 minute
+- Step 1:
+- Order
+- Pick "Get my site" and pay securely with Stripe.
+- 2
+- About 10 minutes
+- Step 2:
+- Tell me about your business
+- A short questionnaire: services, prices, hours, how people book you. Photos are optional.
+- 3
+- You decide
+- Step 3:
+- Review your draft
+- I build your page and send it for your approval. Tell me what to change.
+- 4
+- I publish it when you say yes
+- Step 4:
+- Go live
+- Your page goes live and I handle hosting and small updates for $50 a month.
+- Questions before you start? Email me
+- Pricing
+- One price. No surprises.
+- What you get
+- A one-page website designed for your business
+- Looks great on phones — where most of your customers will find you
+- A Book now button linked to your booking page (Booksy, Square, Vagaro, Fresha…) or your phone
+- Click-to-call and a map with directions
+- Your services, prices, hours and photos
+- A contact form
+- Search-ready basics: page title, description and Google-friendly structure (no ranking promises)
+- Fast, secure hosting with HTTPS
+- Small updates every month: your hours, prices, photos and text
+- Not included
+- Multi-page websites
+- Online stores or payments on your site
+- A custom booking system — I connect the one you already use
+- Logo design or professional photography
+- Search-ranking guarantees or ad management
+- Domain names are handled separately — ask me.
+- The plan
+- $500
+- one-time setup
+- $50
+- /month — hosting and small updates
+- What you pay and when
+- Today
+- $550
+- $500 setup + your first month of hosting
+- Every month after
+- $50
+- Cancel anytime. Your site stays up through the period you've paid for.
+- Get my site
+- Secure checkout by Stripe
+- Checkout is temporarily unavailable.
+- Email me
+- and I'll send a direct link.
+- You approve it before it goes live.
+- Prefer to build it yourself? A website builder is a fine option. This is for owners who'd rather hand it off.
+- You say yes before anything goes live.
+- After you send your answers, I build your page and send you a link. Tell me what to change. Nothing goes live until you approve it, and you can cancel the $50 monthly plan anytime — no call, no hoops.
+- — Ezra Anderson
+- Get my site
+- E
+- Hi, I'm Ezra.
+- I run Sites by Ezra. When you order, you hear from me directly — not a ticket system. I make one-page sites that make it easy for customers to find, call and book local shops.
+- Questions before you buy?
+- Email me
+- — I read every message.
+- EZRA ANDERSON-WYCHE LLC · Phoenix, AZ
+- FAQ
+- Straight answers.
+- Is $500 the whole price?
+- $500 is a one-time setup fee. After that it's $50 a month for hosting and small updates. Checkout today is $550: your $500 setup plus the first month. I don't charge anything else.
+- What does the $50 a month cover?
+- Hosting, HTTPS security, and small updates: changing your hours, prices, photos or text. Bigger changes, like extra pages, I'll quote separately before doing anything.
+- What do you need from me?
+- A 10-minute questionnaire about your business: services, prices, hours, address and how people book you today. Photos and a logo help but they're optional — phone photos are fine.
+- How long does it take?
+- I reach out within 1 business day of your order. Once you've sent your answers I build your page and send you a link to review.
+- What if I don't like it?
+- Tell me what to change. Your site doesn't go live until you approve it.
+- Who owns the site?
+- Your text, photos and logo are yours. I host and maintain the page for you while your plan is active.
+- Can I cancel?
+- Yes, anytime, with no call. Use the Manage billing link in the footer of this site, or email me and I'll cancel it for you. Cancelling takes effect at the end of the period you've paid for, and your site stays up until then.
+- I already use Booksy, Square, Vagaro or Fresha. Does that work?
+- Yes. Your Book now button links straight to your booking page. I don't replace your booking tool — I give it a better front door.
+- Can I get more than one page, an online store, or a custom booking system?
+- Not at this price: this is a one-page site. If you need more, email me and I'll tell you honestly whether I can help and what it would cost.
+- Is checkout secure?
+- Yes. Payment is handled by Stripe, so your card details never touch this site. I only see your name, email, phone number and business name.
+- Something else?
+- Email me
+- .
+- Ready for a page that makes it easy to book you?
+- Order today and you'll hear from me within 1 business day. Nothing goes live until you approve it.
+- Get my site
+- $550 due today, then $50/month. Cancel anytime.
+- Questions first? Email me
+- $500 + $50/mo
+- $550 due today
+- Get my site
+- Sites by Ezra
+- EZRA ANDERSON-WYCHE LLC · PO Box 15754, Phoenix, AZ 85060
+- Privacy
+- Terms
+- Refunds & cancellation
+- Manage billing
+- (opens in a new tab)
+- ezraa10@gmail.com
+- ©
+- 2026
+- Sites by Ezra
+- Payments processed by Stripe
+
+
+## /thank-you/
+- You're in | Sites by Ezra
+- Skip to content
+- Sites by Ezra
+- Examples
+- How it works
+- Pricing
+- FAQ
+- Examples
+- How it works
+- Pricing
+- FAQ
+- You're in. Thank you.
+- Your payment went through. Stripe is emailing your receipt now.
+- Email me your business details
+- I'll send your questionnaire link within 1 business day.
+- What happens next
+- Today:
+- answer a short questionnaire (≈ 10 min). Photos and logo are optional.
+- Within 1 business day:
+- I email you to confirm I have everything.
+- You review your draft and tell me what to change. Nothing goes live until you approve it.
+- I publish your site. Your $50/month covers hosting and small updates.
+- Didn't get a receipt? Check spam, then email
+- ezraa10@gmail.com
+- and I'll sort it out.
+- Ordered twice by mistake? Email me right away.
+- Manage or cancel your plan anytime:
+- Manage billing →
+- (opens in a new tab)
+- Sites by Ezra
+- EZRA ANDERSON-WYCHE LLC · PO Box 15754, Phoenix, AZ 85060
+- Privacy
+- Terms
+- Refunds & cancellation
+- Manage billing
+- (opens in a new tab)
+- ezraa10@gmail.com
+- ©
+- 2026
+- Sites by Ezra
+- Payments processed by Stripe
+
+
+## /privacy/
+- Privacy | Sites by Ezra
+- Skip to content
+- Sites by Ezra
+- Examples
+- How it works
+- Pricing
+- FAQ
+- Get my site
+- Examples
+- How it works
+- Pricing
+- FAQ
+- Privacy
+- Last updated Dec 2, 2026
+- This page explains what Sites by Ezra collects and how it's used, in plain English.
+- Who we are
+- Sites by Ezra is run by EZRA ANDERSON-WYCHE LLC, PO Box 15754, Phoenix, AZ 85060. Contact:
+- ezraa10@gmail.com
+- .
+- What we collect
+- When you order: your name, email, phone number and business name. When you fill in the questionnaire: the business details, text, photos and logo you send so I can build your site.
+- Payments
+- Payments are processed by Stripe. Your card details go straight to Stripe and are never seen or stored by Sites by Ezra.
+- How it's used
+- Only to build and host your website, handle billing, and contact you about your order and site.
+- Who it's shared with
+- Only the service providers needed to do the work: Stripe (payments), Jotform (questionnaire), Google Workspace (email) and GitHub Pages (hosting). Your information is never sold.
+- Cookies and tracking
+- This website sets no tracking cookies and uses no ad pixels or third-party analytics. Stripe's checkout page has its own privacy policy.
+- Your choices
+- To see, correct or delete the information I hold about you, email
+- ezraa10@gmail.com
+- . Some billing records may need to be kept for tax and accounting reasons.
+- Sites by Ezra
+- EZRA ANDERSON-WYCHE LLC · PO Box 15754, Phoenix, AZ 85060
+- Privacy
+- Terms
+- Refunds & cancellation
+- Manage billing
+- (opens in a new tab)
+- ezraa10@gmail.com
+- ©
+- 2026
+- Sites by Ezra
+- Payments processed by Stripe
+
+
+## /terms/
+- Terms | Sites by Ezra
+- Skip to content
+- Sites by Ezra
+- Examples
+- How it works
+- Pricing
+- FAQ
+- Get my site
+- Examples
+- How it works
+- Pricing
+- FAQ
+- Terms
+- Last updated Dec 2, 2026
+- These terms cover the website service sold by EZRA ANDERSON-WYCHE LLC ("Sites by Ezra", "I", "me"). By ordering, you agree to them.
+- The service
+- A one-page website designed for your business, hosting with HTTPS, and small updates each month (your hours, prices, photos and text).
+- Price and billing
+- $500 one-time setup plus $50 a month, billed through Stripe. The first month is charged at purchase, so $550 is due today, then $50 each month after.
+- Approval
+- I send you your draft to review. Your site doesn't go live until you approve it.
+- Cancellation
+- You can cancel the monthly plan anytime from Manage billing or by email. Cancellation takes effect at the end of the period you've paid for, and your site stays up until then.
+- What's not included
+- Multi-page websites
+- Online stores or payments on your site
+- A custom booking system — I connect the one you already use
+- Logo design or professional photography
+- Search-ranking guarantees or ad management
+- Domain names are handled separately — ask me.
+- Your content
+- You confirm you have the right to use the text, photos and logos you send. Your text, photos and logo are yours.
+- Acceptable use
+- Your site can't be used for anything illegal, misleading or harmful. I may decline or take down content that breaks this rule.
+- Limitation of liability
+- The service is provided as described on this site. To the extent the law allows, Sites by Ezra's total liability for any claim is limited to the amount you paid in the three months before the claim, and Sites by Ezra isn't liable for indirect or lost-profit damages.
+- Changes
+- If these terms change, the new version will be posted here with a new date.
+- Contact
+- ezraa10@gmail.com
+- · PO Box 15754, Phoenix, AZ 85060
+- Sites by Ezra
+- EZRA ANDERSON-WYCHE LLC · PO Box 15754, Phoenix, AZ 85060
+- Privacy
+- Terms
+- Refunds & cancellation
+- Manage billing
+- (opens in a new tab)
+- ezraa10@gmail.com
+- ©
+- 2026
+- Sites by Ezra
+- Payments processed by Stripe
+
+
+## /refunds/
+- Refunds & cancellation | Sites by Ezra
+- Skip to content
+- Sites by Ezra
+- Examples
+- How it works
+- Pricing
+- FAQ
+- Get my site
+- Examples
+- How it works
+- Pricing
+- FAQ
+- Refunds & cancellation
+- Last updated Dec 2, 2026
+- Nothing goes live until you approve it. Cancel anytime from Manage billing; you keep access through the paid period. If something went wrong with your order, email me and I'll make it right.
+- How to cancel
+- Open
+- Manage billing
+- (opens in a new tab)
+- (also in the footer of every page) and sign in with the email you used at checkout.
+- Choose
+- Cancel plan
+- . Cancellation takes effect at the end of the period you've paid for, and your site stays up until then.
+- Prefer email? Write to
+- ezraa10@gmail.com
+- and I'll cancel it for you.
+- Ordered twice by mistake?
+- Email me right away at
+- ezraa10@gmail.com
+- .
+- Sites by Ezra
+- EZRA ANDERSON-WYCHE LLC · PO Box 15754, Phoenix, AZ 85060
+- Privacy
+- Terms
+- Refunds & cancellation
+- Manage billing
+- (opens in a new tab)
+- ezraa10@gmail.com
+- ©
+- 2026
+- Sites by Ezra
+- Payments processed by Stripe
+
+
+## /404.html
+- Page not found | Sites by Ezra
+- Skip to content
+- Sites by Ezra
+- Examples
+- How it works
+- Pricing
+- FAQ
+- Get my site
+- Examples
+- How it works
+- Pricing
+- FAQ
+- Page not found
+- That page doesn't exist, or it moved.
+- Go to the homepage
+- Examples
+- How it works
+- Pricing
+- FAQ
+- Sites by Ezra
+- EZRA ANDERSON-WYCHE LLC · PO Box 15754, Phoenix, AZ 85060
+- Privacy
+- Terms
+- Refunds & cancellation
+- Manage billing
+- (opens in a new tab)
+- ezraa10@gmail.com
+- ©
+- 2026
+- Sites by Ezra
+- Payments processed by Stripe

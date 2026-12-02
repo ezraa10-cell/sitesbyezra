@@ -44,6 +44,7 @@ Lines held back until Ezra confirms: free-preview offer ("Want a look first? Ema
 - Cancel anytime
 - You deal with Ezra directly
 - Sample designs. Fictional businesses.
+- This page: Lighthouse 100 speed · 100 accessibility · loads in 0.8 s on mobile. Measured Dec 2, 2026 with Google Lighthouse.
 - Sample designs
 - See what your page could look like.
 - These are fictional businesses I designed to show the style. Open any of them on your phone — they're real, working pages.

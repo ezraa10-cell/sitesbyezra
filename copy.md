@@ -16,6 +16,7 @@ Active variant: **A** for all commitments (T1–T7). Variant B strings are liste
 Lines held back until Ezra confirms: free-preview offer ("Want a look first? Email me about a free preview"), "Already got a preview from me? Use the same button — I'll match your order to it.", "Ordered twice by mistake? Email me and I'll refund the duplicate." (live wording: "Email me right away."), founder "why I do this" sentence, founder photo, governing-law clause in Terms.
 
 
+
 ## /
 - Sites by Ezra | One-Page Websites for Local Businesses
 - Skip to content
@@ -167,7 +168,7 @@ Lines held back until Ezra confirms: free-preview offer ("Want a look first? Ema
 - Can I get more than one page, an online store, or a custom booking system?
 - Not at this price: this is a one-page site. If you need more, email me and I'll tell you honestly whether I can help and what it would cost.
 - Is checkout secure?
-- Yes. Payment is handled by Stripe, so your card details never touch this site. I only see your name, email, phone number and business name.
+- Yes. Payment is handled by Stripe, so your card details never touch this site. I only see your name, email, phone number, business name and billing address.
 - Something else?
 - Email me
 - .
@@ -258,7 +259,7 @@ Lines held back until Ezra confirms: free-preview offer ("Want a look first? Ema
 - ezraa10@gmail.com
 - .
 - What we collect
-- When you order: your name, email, phone number and business name. When you fill in the questionnaire: the business details, text, photos and logo you send so I can build your site.
+- When you order: your name, email, phone number, business name and billing address (collected by Stripe at checkout). When you fill in the questionnaire: the business details, text, photos and logo you send so I can build your site.
 - Payments
 - Payments are processed by Stripe. Your card details go straight to Stripe and are never seen or stored by Sites by Ezra.
 - How it's used

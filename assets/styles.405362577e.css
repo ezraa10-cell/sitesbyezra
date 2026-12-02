@@ -269,3 +269,5 @@ body[data-checkout=off] a[data-cta]{display:none}
 .ty-primary .btn{width:100%;max-width:420px}
 .links-404{list-style:none;padding:0;margin:var(--s5) 0 0;display:flex;flex-wrap:wrap;gap:var(--s2) var(--s5)}
 .links-404 a{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
+.logo .wordmark{white-space:nowrap}
+@media (max-width:399px){.site-header .container{gap:var(--s2)}.logo{font-size:16px}.header-actions{gap:var(--s1)}.header-actions .btn{padding:0 var(--s3);font-size:14px}}

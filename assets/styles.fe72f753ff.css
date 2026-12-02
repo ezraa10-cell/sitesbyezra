@@ -126,7 +126,9 @@ body.menu-open{overflow:hidden}
 .device-phone{position:absolute;right:0;bottom:0;width:38%;max-width:220px;border:8px solid var(--text);border-radius:var(--radius-device);background:var(--text);box-shadow:var(--shadow-2);overflow:hidden}
 .device-phone img{width:100%;height:auto;border-radius:28px}
 .mock-caption{margin-top:var(--s4);text-align:center;font-size:13px;color:var(--faint)}
-@media (max-width:899px){.mock-stage{max-width:420px;padding-top:160px}.device-desktop{width:88%}}
+@media (max-width:899px){.mock-stage{max-width:420px}.device-desktop{width:88%}}
+@media (max-width:599px){.mock-stage{padding-top:80px}}
+@media (min-width:600px) and (max-width:899px){.mock-stage{padding-top:160px}}
 
 /* proof strip */
 .proof{border-top:1px solid var(--border);border-bottom:1px solid var(--border);background:var(--surface)}

@@ -17,8 +17,9 @@ Built by Site Builder from the Website Critic brief (Dec 2, 2026). The generator
 ## Structure
 - `/` homepage · `/thank-you/` (Stripe redirect target, noindex) · `/privacy/` · `/terms/` · `/refunds/` · `404.html`
 - `/examples/barbershop|salon|nail-spa/` — fictional sample sites (noindex, labeled)
-- `/assets/` — hashed CSS/JS, fonts, mockups (+ `mockups/src/`), OG image, `design-tokens.css`, `email-templates.md`, `testimonials.TEMPLATE.md`, `IMAGE-CREDITS.md`
+- `/assets/` — hashed CSS/JS, fonts, mockups (+ `mockups/src/`), OG image, `design-tokens.css`, `IMAGE-CREDITS.md`
 - `copy.md` — every string, Variant A/B marked · `reports/` — Lighthouse JSON
+- Email drafts and the testimonials template live in the build workspace (`/workspace/site-builder/sitesbyezra/internal/`), not on the published site.
 
 ## Checkout kill switch
 If the Stripe link ever stops working, add `data-checkout="off"` to `<body>` on the homepage: all Get my site buttons hide and the pricing card shows an "email me for a direct link" note.
@@ -40,3 +41,6 @@ The pre-redesign site is tagged `pre-redesign-2026-12-02` and kept on branch `ba
 8. SEO/share gaps → canonical, OG/Twitter, JSON-LD (Organization, WebSite, Service, FAQPage), robots.txt, sitemap.xml, branded 404, favicon PNG + apple-touch-icon.
 9. Thin FAQ → 10 questions, single-open accordion.
 10. Mobile → menu button + panel under 900 px, sticky CTA bar under 720 px, 44 px+ tap targets.
+
+## Recheck tweaks (Dec 2, 2026)
+Applied the Website Critic re-audit change list: thank-you step 1 matches the email fallback; privacy no longer names Jotform; 44 px tap targets on sample ribbon/footer and in-body text links; tighter Studio Lumen hero crop; mobile menu backdrop and scroll lock; stronger how-it-works connector line; `twitter:image` on indexable pages; draft markdown files removed from the published tree and disallowed in robots.txt. The hero still says "Questions first? Email me" because Ezra has not confirmed the free-preview offer still stands.

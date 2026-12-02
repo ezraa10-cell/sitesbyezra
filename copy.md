@@ -213,7 +213,7 @@ Lines held back until Ezra confirms: free-preview offer ("Want a look first? Ema
 - I'll send your questionnaire link within 1 business day.
 - What happens next
 - Today:
-- answer a short questionnaire (≈ 10 min). Photos and logo are optional.
+- email me your business details (button above), or wait — I'll send your questionnaire link within 1 business day. Photos and logo are optional.
 - Within 1 business day:
 - I email you to confirm I have everything.
 - You review your draft and tell me what to change. Nothing goes live until you approve it.
@@ -266,7 +266,7 @@ Lines held back until Ezra confirms: free-preview offer ("Want a look first? Ema
 - How it's used
 - Only to build and host your website, handle billing, and contact you about your order and site.
 - Who it's shared with
-- Only the service providers needed to do the work: Stripe (payments), Jotform (questionnaire), Google Workspace (email) and GitHub Pages (hosting). Your information is never sold.
+- Only the service providers needed to do the work: Stripe (payments), the form tool I use to collect your questionnaire (when you fill one in), Google Workspace (email) and GitHub Pages (hosting). Your information is never sold.
 - Cookies and tracking
 - This website sets no tracking cookies and uses no ad pixels or third-party analytics. Stripe's checkout page has its own privacy policy.
 - Your choices

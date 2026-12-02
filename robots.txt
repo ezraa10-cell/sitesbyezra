@@ -1,4 +1,6 @@
 User-agent: *
 Allow: /
 Disallow: /thank-you/
+Disallow: /assets/email-templates.md
+Disallow: /assets/testimonials.TEMPLATE.md
 Sitemap: https://sitesbyezra.com/sitemap.xml

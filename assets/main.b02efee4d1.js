@@ -31,15 +31,18 @@
   var y=d.getElementById('year');if(y)y.textContent=String(new Date().getFullYear());
   // mobile menu
   var btn=d.querySelector('.menu-btn'),panel=btn&&d.getElementById(btn.getAttribute('aria-controls'));
+  var backdrop=d.querySelector('.menu-backdrop');
   var sticky=d.querySelector('.sticky');
   function setMenu(open){
     if(!btn)return;btn.setAttribute('aria-expanded',open?'true':'false');panel.hidden=!open;
+    if(backdrop)backdrop.hidden=!open;
     btn.setAttribute('aria-label',open?'Close menu':'Menu');
     d.body.classList.toggle('menu-open',open);updateSticky();
   }
   if(btn){
     btn.addEventListener('click',function(){setMenu(btn.getAttribute('aria-expanded')!=='true')});
     panel.addEventListener('click',function(e){if(e.target.closest('a'))setMenu(false)});
+    if(backdrop)backdrop.addEventListener('click',function(){setMenu(false)});
     d.addEventListener('keydown',function(e){if(e.key==='Escape'&&btn.getAttribute('aria-expanded')==='true'){setMenu(false);btn.focus()}});
   }
   // sticky CTA: visible once hero CTA leaves view; hidden while pricing button is visible or menu is open

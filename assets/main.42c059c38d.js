@@ -29,5 +29,12 @@ if(bar&&'IntersectionObserver' in window){
 }
 /* checkout kill switch: add ?checkout=off to preview the unavailable notice */
 if(/[?&]checkout=off/.test(location.search)){[].forEach.call(d.querySelectorAll('[data-checkout-note]'),function(n){n.hidden=false})}
+/* reveal: below-the-fold only, once */
+if('IntersectionObserver' in window&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
+ var groups=[['.work-list','.work-row'],['.steps','li'],['.faq-list','details'],['.panel','.panel-grid']];
+ var ro=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');ro.unobserve(e.target)}})},{threshold:.15});
+ groups.forEach(function(g){var c=d.querySelector(g[0]);if(!c)return;[].slice.call(c.querySelectorAll(g[1])).forEach(function(el,i){
+  if(el.getBoundingClientRect().top<innerHeight)return;el.style.setProperty('--i',Math.min(i,3));el.classList.add('rv');ro.observe(el)})});
+}
 /* single-open FAQ fallback for browsers without name= grouping */
 })();

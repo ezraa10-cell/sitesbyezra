@@ -44,6 +44,7 @@ Lines held back until Ezra confirms: free-preview offer ("Want a look first? Ema
 - You approve it before it goes live
 - Cancel anytime
 - You deal with Ezra directly
+- Sample sites I designed to show the style.
 - Sample designs
 - See what your page could look like.
 - These are fictional businesses I designed to show the style. Open any of them on your phone. They're real, working pages.
@@ -72,6 +73,7 @@ Lines held back until Ezra confirms: free-preview offer ("Want a look first? Ema
 - Open the sample
 - (Petal & Polish (sample), opens in a new tab)
 - Samples use made-up names and details. Your page will use your real name, hours, services and photos.
+- Fast by design: this page scores 100 on Google's Lighthouse (mobile, measured Dec 2, 2026).
 - How it works
 - From order to live site in four steps.
 - 01
@@ -137,6 +139,7 @@ Lines held back until Ezra confirms: free-preview offer ("Want a look first? Ema
 - Email me
 - and I'll send a direct link.
 - Secure checkout by Stripe. You approve the site before it goes live.
+- Questions first? Email me.
 - Straight answers.
 - Is $500 the whole price?
 - $500 is a one-time setup fee. After that it's $50 a month for hosting and small updates. Checkout today is $550: your $500 setup plus the first month. I don't charge anything else.

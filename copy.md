@@ -18,90 +18,81 @@ Lines held back until Ezra confirms: free-preview offer ("Want a look first? Ema
 
 
 ## /
-- Sites by Ezra | One-Page Websites for Local Businesses
+- Sites by Ezra | A website that gets your customers to book you
 - Skip to content
 - Sites by Ezra
-- Examples
+- Work
 - How it works
 - Pricing
 - FAQ
 - Get my site
-- Examples
+- Work
 - How it works
 - Pricing
 - FAQ
-- One-page websites for local businesses
-- A one-page website that makes it easy to
-- book you
-- .
-- Done for you, for barbershops, salons, nail spas and other local shops. $500 to set up, then $50 a month for hosting and updates. Cancel anytime.
 - Get my site
-- $550 due today ($500 setup + first month). Secure checkout by Stripe.
-- See sample designs ↓
-- Questions first? Email me
-- Secure checkout (Stripe)
+- One-page websites · Barbers, salons, nail spas
+- A website that gets your customers to
+- book you.
+- I build your one-page site, you approve it, then I host and update it. $500 to set up, then $50 a month. Cancel anytime.
+- Get my site
+- See the work
+- $550 today = $500 setup + first month · Secure checkout by Stripe
+- Checkout is temporarily unavailable.
+- Email me
+- and I'll send a direct link.
 - You approve it before it goes live
 - Cancel anytime
 - You deal with Ezra directly
-- Sample designs. Fictional businesses.
-- This page: Lighthouse 100 speed · 100 accessibility · loads in 0.8 s on mobile. Measured Dec 2, 2026 with Google Lighthouse.
 - Sample designs
 - See what your page could look like.
-- These are fictional businesses I designed to show the style. Open any of them on your phone — they're real, working pages.
-- Barbershop
-- Sample design
+- These are fictional businesses I designed to show the style. Open any of them on your phone. They're real, working pages.
+- BARBERSHOP
 - Harborline Barbers (sample)
 - Dark, confident, built around a big Book now button.
 - Book now button
 - Click-to-call
 - Hours & directions
-- Open sample site
-- (opens in a new tab)
-- Salon
-- Sample design
+- Open the sample
+- (Harborline Barbers (sample), opens in a new tab)
+- SALON
 - Studio Lumen (sample)
 - Light and calm, with services and prices up front.
 - Book now button
 - Click-to-call
 - Hours & directions
-- Open sample site
-- (opens in a new tab)
-- Nail spa
-- Sample design
+- Open the sample
+- (Studio Lumen (sample), opens in a new tab)
+- NAIL SPA
 - Petal & Polish (sample)
 - Soft and photo-forward, easy to book in two taps.
 - Book now button
 - Click-to-call
 - Hours & directions
-- Open sample site
-- (opens in a new tab)
+- Open the sample
+- (Petal & Polish (sample), opens in a new tab)
 - Samples use made-up names and details. Your page will use your real name, hours, services and photos.
 - How it works
 - From order to live site in four steps.
-- 1
-- 1 minute
-- Step 1:
+- 01
 - Order
-- Pick "Get my site" and pay securely with Stripe.
-- 2
-- About 10 minutes
-- Step 2:
+- Pick Get my site and pay securely with Stripe.
+- 1 minute
+- 02
 - Tell me about your business
 - A short questionnaire: services, prices, hours, how people book you. Photos are optional.
-- 3
-- You decide
-- Step 3:
+- About 10 minutes
+- 03
 - Review your draft
 - I build your page and send it for your approval. Tell me what to change.
-- 4
-- I publish it when you say yes
-- Step 4:
+- You decide
+- 04
 - Go live
-- Your page goes live and I handle hosting and small updates for $50 a month.
+- Your page goes live when you say yes. I handle hosting and small updates for $50 a month.
+- When you say yes
 - Questions before you start? Email me
-- Pricing
-- One price. No surprises.
-- What you get
+- Everything a local shop needs on one page.
+- Prefer to build it yourself? A website builder is a fine option. This is for owners who'd rather hand it off.
 - A one-page website designed for your business
 - Looks great on phones — where most of your customers will find you
 - A Book now button linked to your booking page (Booksy, Square, Vagaro, Fresha…) or your phone
@@ -117,12 +108,18 @@ Lines held back until Ezra confirms: free-preview offer ("Want a look first? Ema
 - A custom booking system — I connect the one you already use
 - Logo design or professional photography
 - Search-ranking guarantees or ad management
-- Domain names are handled separately — ask me.
-- The plan
+- Domain names are handled separately.
+- Ask me.
+- Pricing
+- One price. No surprises.
+- 500 dollars
 - $500
-- one-time setup
+- One-time setup
+- plus 50 dollars a month
+- +
 - $50
-- /month — hosting and small updates
+- /month
+- hosting and small updates
 - What you pay and when
 - Today
 - $550
@@ -130,25 +127,16 @@ Lines held back until Ezra confirms: free-preview offer ("Want a look first? Ema
 - Every month after
 - $50
 - Cancel anytime. Your site stays up through the period you've paid for.
-- Get my site
-- Secure checkout by Stripe
+- A one-page website designed for your business
+- Looks great on phones
+- Book now button and click-to-call
+- Fast, secure HTTPS hosting
+- Small monthly updates: hours, prices, photos, text
+- Get my site — $550 today
 - Checkout is temporarily unavailable.
 - Email me
 - and I'll send a direct link.
-- You approve it before it goes live.
-- Prefer to build it yourself? A website builder is a fine option. This is for owners who'd rather hand it off.
-- You say yes before anything goes live.
-- After you send your answers, I build your page and send you a link. Tell me what to change. Nothing goes live until you approve it, and you can cancel the $50 monthly plan anytime — no call, no hoops.
-- — Ezra Anderson
-- Get my site
-- E
-- Hi, I'm Ezra.
-- I run Sites by Ezra. When you order, you hear from me directly — not a ticket system. I make one-page sites that make it easy for customers to find, call and book local shops.
-- Questions before you buy?
-- Email me
-- — I read every message.
-- EZRA ANDERSON-WYCHE LLC · Phoenix, AZ
-- FAQ
+- Secure checkout by Stripe. You approve the site before it goes live.
 - Straight answers.
 - Is $500 the whole price?
 - $500 is a one-time setup fee. After that it's $50 a month for hosting and small updates. Checkout today is $550: your $500 setup plus the first month. I don't charge anything else.
@@ -170,88 +158,92 @@ Lines held back until Ezra confirms: free-preview offer ("Want a look first? Ema
 - Not at this price: this is a one-page site. If you need more, email me and I'll tell you honestly whether I can help and what it would cost.
 - Is checkout secure?
 - Yes. Payment is handled by Stripe, so your card details never touch this site. I only see your name, email, phone number, business name and billing address.
-- Something else?
+- Ready for a page that books for you?
+- $500 to set up, then $50 a month. Cancel anytime.
+- Get my site
+- Prefer to ask first? Email me.
+- Checkout is temporarily unavailable.
 - Email me
-- .
-- Ready for a page that makes it easy to book you?
-- Order today and you'll hear from me within 1 business day. Nothing goes live until you approve it.
-- Get my site
-- $550 due today, then $50/month. Cancel anytime.
-- Questions first? Email me
-- $500 + $50/mo
-- $550 due today
-- Get my site
+- and I'll send a direct link.
 - Sites by Ezra
-- EZRA ANDERSON-WYCHE LLC · PO Box 15754, Phoenix, AZ 85060
+- EZRA ANDERSON-WYCHE LLC · PO Box 15754 · Phoenix, AZ 85060
+- Work
+- How it works
+- Pricing
+- FAQ
+- Manage billing
+- (opens in a new tab)
+- Email me
 - Privacy
 - Terms
 - Refunds & cancellation
-- Manage billing
-- (opens in a new tab)
-- ezraa10@gmail.com
-- ©
-- 2026
-- Sites by Ezra
-- Payments processed by Stripe
+- © 2026 Sites by Ezra · Payments processed by Stripe
+- $550 today
+- Get my site
 
 
 ## /thank-you/
 - You're in | Sites by Ezra
 - Skip to content
 - Sites by Ezra
-- Examples
+- Work
 - How it works
 - Pricing
 - FAQ
-- Examples
+- Work
 - How it works
 - Pricing
 - FAQ
-- You're in. Thank you.
-- Your payment went through. Stripe is emailing your receipt now.
-- Email me your business details
-- I'll send your questionnaire link within 1 business day.
-- What happens next
-- Today:
-- email me your business details (button above), or wait — I'll send your questionnaire link within 1 business day. Photos and logo are optional.
-- Within 1 business day:
-- I email you to confirm I have everything.
-- You review your draft and tell me what to change. Nothing goes live until you approve it.
-- I publish your site. Your $50/month covers hosting and small updates.
-- Didn't get a receipt? Check spam, then email
+- Order received
+- You're in. Here's what happens next.
+- 01
+- Check your email for the receipt
+- Stripe is emailing it now. Didn't get it? Check spam, then
+- email me
+- .
+- 02
+- I email you within 1 business day
+- I'll send your questionnaire link and confirm I have what I need. Want to start now? Email me your business details. Photos and logo are optional.
+- 03
+- You review the draft and approve it
+- Tell me what to change. Nothing goes live until you say yes. Your $50/month covers hosting and small updates.
+- Email me
+- Back to site
+- Ordered twice by mistake? Email me right away at
 - ezraa10@gmail.com
-- and I'll sort it out.
-- Ordered twice by mistake? Email me right away.
+- .
 - Manage or cancel your plan anytime:
-- Manage billing →
+- Manage billing
 - (opens in a new tab)
 - Sites by Ezra
-- EZRA ANDERSON-WYCHE LLC · PO Box 15754, Phoenix, AZ 85060
+- EZRA ANDERSON-WYCHE LLC · PO Box 15754 · Phoenix, AZ 85060
+- Work
+- How it works
+- Pricing
+- FAQ
+- Manage billing
+- (opens in a new tab)
+- Email me
 - Privacy
 - Terms
 - Refunds & cancellation
-- Manage billing
-- (opens in a new tab)
-- ezraa10@gmail.com
-- ©
-- 2026
-- Sites by Ezra
-- Payments processed by Stripe
+- © 2026 Sites by Ezra · Payments processed by Stripe
 
 
 ## /privacy/
 - Privacy | Sites by Ezra
 - Skip to content
 - Sites by Ezra
-- Examples
+- Work
 - How it works
 - Pricing
 - FAQ
 - Get my site
-- Examples
+- Work
 - How it works
 - Pricing
 - FAQ
+- Get my site
 - Privacy
 - Last updated Dec 2, 2026
 - This page explains what Sites by Ezra collects and how it's used, in plain English.
@@ -274,32 +266,34 @@ Lines held back until Ezra confirms: free-preview offer ("Want a look first? Ema
 - ezraa10@gmail.com
 - . Some billing records may need to be kept for tax and accounting reasons.
 - Sites by Ezra
-- EZRA ANDERSON-WYCHE LLC · PO Box 15754, Phoenix, AZ 85060
+- EZRA ANDERSON-WYCHE LLC · PO Box 15754 · Phoenix, AZ 85060
+- Work
+- How it works
+- Pricing
+- FAQ
+- Manage billing
+- (opens in a new tab)
+- Email me
 - Privacy
 - Terms
 - Refunds & cancellation
-- Manage billing
-- (opens in a new tab)
-- ezraa10@gmail.com
-- ©
-- 2026
-- Sites by Ezra
-- Payments processed by Stripe
+- © 2026 Sites by Ezra · Payments processed by Stripe
 
 
 ## /terms/
 - Terms | Sites by Ezra
 - Skip to content
 - Sites by Ezra
-- Examples
+- Work
 - How it works
 - Pricing
 - FAQ
 - Get my site
-- Examples
+- Work
 - How it works
 - Pricing
 - FAQ
+- Get my site
 - Terms
 - Last updated Dec 2, 2026
 - These terms cover the website service sold by EZRA ANDERSON-WYCHE LLC ("Sites by Ezra", "I", "me"). By ordering, you agree to them.
@@ -330,32 +324,34 @@ Lines held back until Ezra confirms: free-preview offer ("Want a look first? Ema
 - ezraa10@gmail.com
 - · PO Box 15754, Phoenix, AZ 85060
 - Sites by Ezra
-- EZRA ANDERSON-WYCHE LLC · PO Box 15754, Phoenix, AZ 85060
+- EZRA ANDERSON-WYCHE LLC · PO Box 15754 · Phoenix, AZ 85060
+- Work
+- How it works
+- Pricing
+- FAQ
+- Manage billing
+- (opens in a new tab)
+- Email me
 - Privacy
 - Terms
 - Refunds & cancellation
-- Manage billing
-- (opens in a new tab)
-- ezraa10@gmail.com
-- ©
-- 2026
-- Sites by Ezra
-- Payments processed by Stripe
+- © 2026 Sites by Ezra · Payments processed by Stripe
 
 
 ## /refunds/
 - Refunds & cancellation | Sites by Ezra
 - Skip to content
 - Sites by Ezra
-- Examples
+- Work
 - How it works
 - Pricing
 - FAQ
 - Get my site
-- Examples
+- Work
 - How it works
 - Pricing
 - FAQ
+- Get my site
 - Refunds & cancellation
 - Last updated Dec 2, 2026
 - Nothing goes live until you approve it. Cancel anytime from Manage billing; you keep access through the paid period. If something went wrong with your order, email me and I'll make it right.
@@ -375,48 +371,52 @@ Lines held back until Ezra confirms: free-preview offer ("Want a look first? Ema
 - ezraa10@gmail.com
 - .
 - Sites by Ezra
-- EZRA ANDERSON-WYCHE LLC · PO Box 15754, Phoenix, AZ 85060
+- EZRA ANDERSON-WYCHE LLC · PO Box 15754 · Phoenix, AZ 85060
+- Work
+- How it works
+- Pricing
+- FAQ
+- Manage billing
+- (opens in a new tab)
+- Email me
 - Privacy
 - Terms
 - Refunds & cancellation
-- Manage billing
-- (opens in a new tab)
-- ezraa10@gmail.com
-- ©
-- 2026
-- Sites by Ezra
-- Payments processed by Stripe
+- © 2026 Sites by Ezra · Payments processed by Stripe
 
 
 ## /404.html
 - Page not found | Sites by Ezra
 - Skip to content
 - Sites by Ezra
-- Examples
+- Work
 - How it works
 - Pricing
 - FAQ
 - Get my site
-- Examples
+- Work
 - How it works
 - Pricing
 - FAQ
+- Get my site
+- Error 404
 - Page not found
 - That page doesn't exist, or it moved.
 - Go to the homepage
-- Examples
+- Work
 - How it works
 - Pricing
 - FAQ
 - Sites by Ezra
-- EZRA ANDERSON-WYCHE LLC · PO Box 15754, Phoenix, AZ 85060
+- EZRA ANDERSON-WYCHE LLC · PO Box 15754 · Phoenix, AZ 85060
+- Work
+- How it works
+- Pricing
+- FAQ
+- Manage billing
+- (opens in a new tab)
+- Email me
 - Privacy
 - Terms
 - Refunds & cancellation
-- Manage billing
-- (opens in a new tab)
-- ezraa10@gmail.com
-- ©
-- 2026
-- Sites by Ezra
-- Payments processed by Stripe
+- © 2026 Sites by Ezra · Payments processed by Stripe
